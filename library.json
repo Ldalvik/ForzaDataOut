@@ -1,0 +1,13 @@
+{
+  "name": "ForzaDataOut",
+  "version": "1.0",
+  "keywords": "forza, UDP, telemetry",
+  "description": "Receive and parse UDP packets with Forza Horizon telemetry data",
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/Ldalvik/ForzaDataOut.git"
+  },
+  "frameworks": "arduino",
+  "platforms": ["espidf"]
+}

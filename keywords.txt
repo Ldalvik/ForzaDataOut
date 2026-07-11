@@ -1,0 +1,11 @@
+ForzaDataOut    KEYWORD1
+
+TelemetryCallback  KEYWORD2
+
+start KEYWORD2
+set   KEYWORD2
+
+getCarClass  KEYWORD2
+getCarDrivetrainType KEYWORD2
+getCarType  KEYWORD2
+getCarName  KEYWORD2
